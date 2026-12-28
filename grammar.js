@@ -9,9 +9,6 @@
  * @see {@link https://github.com/chipsalliance/firrtl-spec|official spec}
  */
 
-/* eslint-disable arrow-parens */
-/* eslint-disable camelcase */
-/* eslint-disable-next-line spaced-comment */
 /// <reference types="tree-sitter-cli/dsl" />
 // @ts-check
 
@@ -30,7 +27,7 @@ function sep1(sep, rule) {
   return seq(rule, repeat(seq(sep, rule)));
 }
 
-module.exports = grammar({
+export default grammar({
   name: 'firrtl',
 
   externals: $ => [
