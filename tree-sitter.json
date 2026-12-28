@@ -1,0 +1,51 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "firrtl",
+      "camelcase": "FIRRTL",
+      "title": "FIRRTL",
+      "scope": "source.firrtl",
+      "file-types": [
+        "fir"
+      ],
+      "highlights": "queries/highlights.scm",
+      "injections": "queries/injections.scm",
+      "locals": "queries/locals.scm",
+      "injection-regex": "^firrtl$",
+      "class-name": "TreeSitterFIRRTL"
+    }
+  ],
+  "metadata": {
+    "version": "0.8.0",
+    "license": "Apache-2.0",
+    "description": "FIRRTL grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Aliaksei Chapyzhenka",
+        "email": "alex.drom@gmail.com"
+      },
+      {
+        "name": "Amaan Qureshi",
+        "email": "amaanq12@gmail.com"
+      },
+      {
+        "name": "Andrew Young",
+        "email": "youngar17@gmail.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-firrtl"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
